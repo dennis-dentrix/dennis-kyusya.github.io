@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Denis Kyusya — Full-Stack Developer</title>
+    <title>Denis Kyusya · Full-Stack Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
@@ -11,18 +11,19 @@
     />
     <style>
       :root {
-        --bg: #0a0a0a;
-        --surface: #111111;
-        --border: #1e1e1e;
-        --border-light: #2a2a2a;
-        --text: #e8e6e0;
-        --text-muted: #6b6860;
-        --text-dim: #3a3835;
-        --accent: #d4ff00;
-        --accent-dim: rgba(212, 255, 0, 0.08);
-        --accent-border: rgba(212, 255, 0, 0.2);
-        --blue: #4d9eff;
-        --red: #ff5e5e;
+        --bg: #0a0d12;
+        --surface: #12161d;
+        --border: #212630;
+        --border-light: #2d333f;
+        --text: #eef1f5;
+        --text-muted: #8993a1;
+        --text-dim: #4a515c;
+        --accent: #4fd1c5;
+        --accent-text: #06231f;
+        --accent-dim: rgba(79, 209, 197, 0.08);
+        --accent-border: rgba(79, 209, 197, 0.25);
+        --blue: #6ea8fe;
+        --red: #ff6b6b;
         --font-display: "Syne", sans-serif;
         --font-body: "DM Sans", sans-serif;
         --font-mono: "DM Mono", monospace;
@@ -250,11 +251,11 @@
         font-family: var(--font-mono);
         font-size: 13px;
         background: var(--accent);
-        color: #0a0a0a;
-        padding: 12px 28px;
+        color: var(--accent-text);
+        padding: 14px 32px;
         border: none;
         cursor: none;
-        font-weight: 400;
+        font-weight: 500;
         letter-spacing: 0.02em;
         text-decoration: none;
         transition:
@@ -264,7 +265,7 @@
       }
       .btn-primary:hover {
         transform: translate(-2px, -2px);
-        box-shadow: 4px 4px 0 rgba(212, 255, 0, 0.3);
+        box-shadow: 4px 4px 0 rgba(79, 209, 197, 0.3);
       }
       .btn-ghost {
         font-family: var(--font-mono);
@@ -285,7 +286,7 @@
         border-color: var(--text-muted);
       }
 
-      /* Hero right — stats/terminal */
+      /* Hero right - stats/terminal */
       .hero-right {
         display: flex;
         flex-direction: column;
@@ -556,10 +557,6 @@
       .skill-group:hover {
         background: #0f0f0f;
       }
-      .skill-group-icon {
-        font-size: 22px;
-        margin-bottom: 16px;
-      }
       .skill-group-title {
         font-family: var(--font-display);
         font-size: 16px;
@@ -567,6 +564,8 @@
         color: var(--text);
         margin-bottom: 16px;
         letter-spacing: -0.02em;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
       }
       .skill-tags {
         display: flex;
@@ -755,7 +754,7 @@
         font-weight: 300;
       }
       .exp-bullets li::before {
-        content: "—";
+        content: "-";
         position: absolute;
         left: 0;
         color: var(--text-dim);
@@ -826,14 +825,14 @@
       }
       .contact-link.primary {
         background: var(--accent);
-        color: #0a0a0a;
+        color: var(--accent-text);
         border-color: var(--accent);
         font-weight: 500;
       }
       .contact-link.primary:hover {
-        background: #c8f000;
-        border-color: #c8f000;
-        color: #0a0a0a;
+        background: #6fe0d5;
+        border-color: #6fe0d5;
+        color: var(--accent-text);
       }
 
       /* ── FOOTER ── */
@@ -989,7 +988,7 @@
         <p class="hero-desc">
           I build production-grade web applications and scalable SaaS platforms.
           Currently running
-          <strong style="color: var(--text)">DiraSchool</strong> — a live school
+          <strong style="color: var(--text)">DiraSchool</strong>, a live school
           management system serving Kenya's CBC curriculum.
         </p>
         <div class="hero-actions">
@@ -1031,7 +1030,7 @@
               ><span class="t-out">,</span><br />
               &nbsp;&nbsp;<span class="t-key">"location"</span
               ><span class="t-out">: </span
-              ><span class="t-str">"Nairobi, Kenya 🇰🇪"</span
+              ><span class="t-str">"Nairobi, Kenya"</span
               ><span class="t-out">,</span><br />
               &nbsp;&nbsp;<span class="t-key">"status"</span
               ><span class="t-out">: </span
@@ -1051,11 +1050,11 @@
             <div class="stat-label">Experience</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">500<span>+</span></div>
-            <div class="stat-label">Papers Written</div>
+            <div class="stat-num">3<span>+</span></div>
+            <div class="stat-label">Cloud Platforms</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">80<span>%</span></div>
+            <div class="stat-num">90<span>%</span></div>
             <div class="stat-label">Client Retention</div>
           </div>
         </div>
@@ -1079,44 +1078,40 @@
         <div class="about-grid">
           <div class="about-text reveal">
             <div class="about-highlight">
-              From freelance builds to a live SaaS product — I ship real things
-              that solve real problems.
+              I build the full picture: products, infrastructure, and the
+              data that tells you whether it's working.
             </div>
             <p>
-              I'm a full-stack developer based in Nairobi, Kenya, with a B.Sc.
-              in Information Technology from Machakos University. Over the past
-              3–5 years I've worked with clients across the US, UK, and EU,
-              building everything from e-commerce platforms to fintech
-              dashboards.
+              I'm a full-stack developer and data analyst based in Nairobi,
+              Kenya, working across the entire product lifecycle, from backend
+              architecture and cloud infrastructure to the frontend interfaces
+              people actually use. Over the past 3–5 years I've partnered with
+              clients across the US, UK, and EU, building everything from
+              e-commerce platforms and fintech dashboards to internal data
+              tooling.
             </p>
             <p>
               Today I'm the founder of <strong>DiraSchool</strong>, a
               multi-tenant SaaS school management information system built
               specifically for Kenya's Competency-Based Curriculum (CBC). I
-              architected and deployed the entire stack — from a Next.js +
-              Express monorepo to Nginx, PM2, SSL, and payment integrations —
-              and I'm currently onboarding the first paying schools.
+              architected and deployed the entire stack, from a Next.js +
+              Express monorepo to Nginx, PM2, SSL, and payment integrations,
+              hosted across DigitalOcean, AWS, and Cloudflare, and I'm
+              currently onboarding the first paying schools.
             </p>
             <p>
-              Beyond engineering, I bring a parallel career in technical and
-              academic writing: 500+ papers across STEM, computer science, and
-              the social sciences for international clients. That background
-              sharpens how I document, communicate, and reason through problems.
+              Alongside product engineering, I work on data analysis:
+              cleaning, modeling, and visualizing operational and business
+              data to help teams make sense of what's actually happening and
+              decide what to do next. I like working across the stack, from
+              schema design to shipped feature to the dashboard that measures
+              it.
             </p>
           </div>
           <div class="about-sidebar reveal reveal-delay-2">
             <div class="info-block">
               <div class="info-label">Location</div>
               <div class="info-value">Nairobi, Kenya</div>
-            </div>
-            <div class="info-block">
-              <div class="info-label">Education</div>
-              <div class="info-value">
-                B.Sc. Information Technology<br /><span
-                  style="color: var(--text-muted); font-size: 13px"
-                  >Machakos University, 2019–2023</span
-                >
-              </div>
             </div>
             <div class="info-block">
               <div class="info-label">Current Venture</div>
@@ -1152,7 +1147,6 @@
         </div>
         <div class="skills-grid">
           <div class="skill-group reveal">
-            <div class="skill-group-icon">⚡</div>
             <div class="skill-group-title">Frontend</div>
             <div class="skill-tags">
               <span class="skill-tag">Next.js</span>
@@ -1164,7 +1158,6 @@
             </div>
           </div>
           <div class="skill-group reveal reveal-delay-1">
-            <div class="skill-group-icon">⚙️</div>
             <div class="skill-group-title">Backend</div>
             <div class="skill-tags">
               <span class="skill-tag">Node.js</span>
@@ -1176,7 +1169,6 @@
             </div>
           </div>
           <div class="skill-group reveal reveal-delay-2">
-            <div class="skill-group-icon">🗄️</div>
             <div class="skill-group-title">Databases</div>
             <div class="skill-tags">
               <span class="skill-tag">PostgreSQL</span>
@@ -1186,9 +1178,10 @@
             </div>
           </div>
           <div class="skill-group reveal">
-            <div class="skill-group-icon">🚀</div>
             <div class="skill-group-title">DevOps & Infra</div>
             <div class="skill-tags">
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">Cloudflare</span>
               <span class="skill-tag">DigitalOcean</span>
               <span class="skill-tag">Nginx</span>
               <span class="skill-tag">PM2</span>
@@ -1198,7 +1191,6 @@
             </div>
           </div>
           <div class="skill-group reveal reveal-delay-1">
-            <div class="skill-group-icon">🔗</div>
             <div class="skill-group-title">Integrations</div>
             <div class="skill-tags">
               <span class="skill-tag">Pesapal</span>
@@ -1210,14 +1202,14 @@
             </div>
           </div>
           <div class="skill-group reveal reveal-delay-2">
-            <div class="skill-group-icon">✍️</div>
-            <div class="skill-group-title">Writing & Docs</div>
+            <div class="skill-group-title">Data & Analytics</div>
             <div class="skill-tags">
-              <span class="skill-tag">Technical Writing</span>
-              <span class="skill-tag">Academic Research</span>
-              <span class="skill-tag">APA / MLA / Chicago</span>
-              <span class="skill-tag">Zotero</span>
-              <span class="skill-tag">Grammarly / Turnitin</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">Data Visualization</span>
+              <span class="skill-tag">Excel / Google Sheets</span>
+              <span class="skill-tag">Power BI</span>
             </div>
           </div>
         </div>
@@ -1245,7 +1237,7 @@
               <div class="project-desc">
                 A live multi-tenant SaaS school management information system
                 built for Kenya's CBC curriculum. Handles student records, fee
-                management, SMS notifications, and parent communication —
+                management, SMS notifications, and parent communication,
                 currently onboarding paying schools.
               </div>
               <div class="project-tags">
@@ -1260,8 +1252,68 @@
             <div class="project-arrow">↗</div>
           </a>
 
-          <div class="project-item reveal">
+          <a
+            href="https://bahari-motors.vercel.app/"
+            target="_blank"
+            class="project-item reveal"
+          >
             <div class="project-num">02</div>
+            <div>
+              <div class="project-title">Baharimotors</div>
+              <div class="project-desc">
+                A vehicle dealership and marketplace platform for browsing,
+                listing, and inquiring about cars, with a responsive catalogue
+                and inquiry flow built for dealership sales.
+              </div>
+              <div class="project-tags">
+                <span class="project-tag featured">Live Product</span>
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">Vercel</span>
+              </div>
+            </div>
+            <div class="project-arrow">↗</div>
+          </a>
+
+          <div class="project-item reveal">
+            <div class="project-num">03</div>
+            <div>
+              <div class="project-title">Palo Alto</div>
+              <div class="project-desc">
+                A security and networking tool built for internal use,
+                focused on network monitoring and automation workflows.
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">Security</span>
+                <span class="project-tag">Network Automation</span>
+                <span class="project-tag featured">Internal Tool</span>
+              </div>
+            </div>
+            <div class="project-arrow">→</div>
+          </div>
+
+          <a
+            href="https://bioafriq-web.j77-3944-2019.workers.dev/"
+            target="_blank"
+            class="project-item reveal"
+          >
+            <div class="project-num">04</div>
+            <div>
+              <div class="project-title">Bioafriq</div>
+              <div class="project-desc">
+                A web platform for an African agri-food company, presenting
+                its products and sourcing story to a global audience.
+              </div>
+              <div class="project-tags">
+                <span class="project-tag featured">Live Product</span>
+                <span class="project-tag">Cloudflare Workers</span>
+                <span class="project-tag">Agri-Tech</span>
+              </div>
+            </div>
+            <div class="project-arrow">↗</div>
+          </a>
+
+          <div class="project-item reveal">
+            <div class="project-num">05</div>
             <div>
               <div class="project-title">SaaS Analytics Dashboard</div>
               <div class="project-desc">
@@ -1280,7 +1332,7 @@
           </div>
 
           <div class="project-item reveal">
-            <div class="project-num">03</div>
+            <div class="project-num">06</div>
             <div>
               <div class="project-title">E-Commerce Platform</div>
               <div class="project-desc">
@@ -1315,7 +1367,7 @@
         <div class="exp-list">
           <div class="exp-item reveal">
             <div class="exp-meta">
-              <div class="exp-period">2024 — Present</div>
+              <div class="exp-period">2024–Present</div>
               <div class="exp-status">Active</div>
             </div>
             <div class="exp-content">
@@ -1338,7 +1390,7 @@
                   platform
                 </li>
                 <li>
-                  Executing go-to-market strategy — direct headteacher outreach,
+                  Executing go-to-market strategy: direct headteacher outreach,
                   school expos, and referral network
                 </li>
               </ul>
@@ -1347,12 +1399,12 @@
 
           <div class="exp-item reveal">
             <div class="exp-meta">
-              <div class="exp-period">2020 — Present</div>
+              <div class="exp-period">2020–Present</div>
             </div>
             <div class="exp-content">
               <div class="exp-role">Freelance Full-Stack Developer</div>
               <div class="exp-company">
-                Self-Employed · Remote — US, UK, EU Clients
+                Self-Employed · Remote, US, UK, EU Clients
               </div>
               <ul class="exp-bullets">
                 <li>
@@ -1373,25 +1425,25 @@
 
           <div class="exp-item reveal">
             <div class="exp-meta">
-              <div class="exp-period">2020 — Present</div>
+              <div class="exp-period">2020–Present</div>
             </div>
             <div class="exp-content">
-              <div class="exp-role">Freelance Academic & Technical Writer</div>
+              <div class="exp-role">Freelance Data Analyst</div>
               <div class="exp-company">
-                Self-Employed · Remote — US, UK, AU Clients
+                Self-Employed · Remote, US, UK, EU Clients
               </div>
               <ul class="exp-bullets">
                 <li>
-                  Produced 500+ research papers across STEM, medical sciences,
-                  and the social sciences
+                  Cleaned, modeled, and analyzed operational and business
+                  datasets to surface trends and support decisions
                 </li>
                 <li>
-                  Maintained 80%+ client retention with zero-plagiarism,
-                  deadline-driven delivery
+                  Built dashboards and reports using Python, SQL, and Power BI
+                  to track key business metrics
                 </li>
                 <li>
-                  Specialised in biomedical research, CS theory, engineering
-                  reports, and sociological analysis
+                  Delivered data work for clients across e-commerce, fintech,
+                  and SaaS with a 90%+ client retention rate
                 </li>
               </ul>
             </div>
@@ -1415,7 +1467,7 @@
           </p>
           <div class="contact-links reveal">
             <a href="mailto:denkyusya@gmail.com" class="contact-link primary">
-              ✉ denkyusya@gmail.com
+              denkyusya@gmail.com
             </a>
             <a
               href="https://www.linkedin.com/in/dennis-kyusya-dirant?utm_source=share_via&utm_content=profile&utm_medium=member_android"
@@ -1446,7 +1498,7 @@
     <footer>
       <div class="footer-name">Denis Kyusya</div>
       <div class="footer-copy">
-        © 2025 · Built with intention · Nairobi, Kenya 🇰🇪
+        © 2025 · Built with intention · Nairobi, Kenya
       </div>
     </footer>
 
